@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalendarz adwentowy</title>
+    <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+    <div id="niespodzianka">
+        <p id="jaki_dzien"></p>
+        <p id="tekst"></p>
+        <img src="" id="zdjecie">
+        <input type="button" onclick="zamknij('niespodzianka')" value="&times;">
+    </div>
+    <div id="zawczesnie">
+        <h2>Za wcześnie na niespodziankę!!!</h2>
+        <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExamYxZzV4cXduaHN4NnMya2I3ajA1dHlidG9ucnd2eDgwYXUxbTI5eCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/P53TSsopKicrm/giphy.gif" height="250px">
+        <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Y2hqbG54OTc5dnZ5eGt6bG1pemhvbWtxenU5Ym4xMTZoaml6em15ciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/OPU6wzx8JrHna/giphy.gif" height="250px"><br>
+        <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3czQ1cGUzNnppOWZzYm96c2prNHFidXJ3MzBpYnJ4aXNyMmdoMHBueSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Lr6hRUytUcabMUlHS6/giphy.gif" height="250px">
+        <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NXI5ejg0NjlleDNpdHVtaTJudHpmM2V2NXZ4ZWxpcnBjMGE0aXZwbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/0T1tm4a0mrDXXJBO4g/giphy.gif" height="250px">
+        <input type="button" onclick="zamknij('zawczesnie')" value="&times;">
+    </div>
+    <header>
+        <h2>Kalendarz adwentowy</h2>
+    </header>
+    <main>
+        <section id="glowna" onclick="pokazKalendarz()">
+            <img src="domek.jpg" alt="" width="100%">
+        </section>
+        <section id="drugaglowna">
+        <div id="o1" onclick="okienko('o1')">
+            <img src="okno1.jpg" alt="" width="100%" id="drzwi1"><br>
+            <span>Dzień 1</span>
+        </div>
+        <div id="o2" onclick="okienko('o2')">
+            <img src="okno1.jpg" alt="" width="100%" id="drzwi2"><br>
+            <span>Dzień 2</span>
+        </div>
+        <div id="o3" onclick="okienko('o3')">
+            <img src="okno1.jpg" alt="" width="100%" id="drzwi3"><br>
+            <span>Dzień 3</span>
+        </div>
+        <div id="o4" onclick="okienko('o4')">
+            <img src="okno1.jpg" alt="" width="100%" id="drzwi4"><br>
+            <span>Dzień 4</span>
+        </div>
+        <div id="o5" onclick="okienko('o5')">
+            <img src="okno1.jpg" alt="" width="100%" id="drzwi5"><br>
+            <span>Dzień 5</span>
+        </div>
+        <div id="o6" onclick="okienko('o6')">
+            <img src="okno1.jpg" alt="" width="100%" id="drzwi6"><br>
+            <span>Dzień 6</span>
+        </div><br>
+        <div id="o7" onclick="okienko('o7')">
+            <img src="okno1.jpg" alt="" width="100%" id="drzwi7"><br>
+            <span>Dzień 7</span>
+        </div>
+        <div id="o8" onclick="okienko('o8')">
+            <img src="okno1.jpg" alt="" width="100%" id="drzwi8"><br>
+            <span>Dzień 8</span>
+        </div>
+        <div id="o9" onclick="okienko('o9')">
+            <img src="okno1.jpg" alt="" width="100%" id="drzwi9"><br>
+            <span>Dzień 9</span>
+        </div>
+        <div id="o10" onclick="okienko('o10')">
+            <img src="okno1.jpg" alt="" width="100%" id="drzwi10"><br>
+            <span>Dzień 10</span>
+        </div>
+        <div id="o11" onclick="okienko('o11')">
+            <img src="okno1.jpg" alt="" width="100%" id="drzwi11"><br>
+            <span>Dzień 11</span>
+        </div>
+        <div id="o12" onclick="okienko('o12')">
+            <img src="okno1.jpg" alt="" width="100%" id="drzwi12"><br>
+            <span>Dzień 12</span>
+        </div>
+        <div id="o13" onclick="okienko('o13')">
+            <img src="okno1.jpg" alt="" width="100%" id="drzwi13"><br>
+            <span>Dzień 13</span>
+        </div>
+        <div id="o14" onclick="okienko('o14')">
+            <img src="okno1.jpg" alt="" width="100%" id="drzwi14"><br>
+            <span>Dzień 14</span>
+        </div>
+        <div id="o15" onclick="okienko('o15')">
+            <img src="okno1.jpg" alt="" width="100%" id="drzwi15"><br>
+            <span>Dzień 15</span>
+        </div>
+        <div id="o16" onclick="okienko('o16')">
+            <img src="okno1.jpg" alt="" width="100%" id="drzwi16"><br>
+            <span>Dzień 16</span>
+        </div>
+        <div id="o17" onclick="okienko('o17')">
+            <img src="okno1.jpg" alt="" width="100%" id="drzwi17"><br>
+            <span>Dzień 17</span>
+        </div>
+        <div id="o18" onclick="okienko('o18')">
+            <img src="okno1.jpg" alt="" width="100%" id="drzwi18"><br>
+            <span>Dzień 18</span>
+        </div><br>
+        <div id="o19" onclick="okienko('o19')">
+            <img src="okno1.jpg" alt="" width="100%" id="drzwi19"><br>
+            <span>Dzień 19</span>
+        </div>
+        <div id="o20" onclick="okienko('o20')">
+            <img src="okno1.jpg" alt="" width="100%" id="drzwi20"><br>
+            <span>Dzień 20</span>
+        </div>
+        <div id="o21" onclick="okienko('o21')">
+            <img src="okno1.jpg" alt="" width="100%" id="drzwi21"><br>
+            <span>Dzień 21</span>
+        </div>
+        <div id="o22" onclick="okienko('o22')">
+            <img src="okno1.jpg" alt="" width="100%" id="drzwi22"><br>
+            <span>Dzień 22</span>
+        </div>
+        <div id="o23" onclick="okienko('o23')">
+            <img src="okno1.jpg" alt="" width="100%" id="drzwi23"><br>
+            <span>Dzień 23</span>
+        </div>
+        <div id="o24" onclick="okienko('o24')">
+            <img src="okno1.jpg" alt="" width="100%" id="drzwi24"><br>
+            <span>Dzień 24</span>
+        </div>
+        </section>
+        
+    </main>
+    <footer>
+        <p>Dla mojej ukochanej Zosiuni - Kuba&hearts;</p>
+    </footer>
+
+    <script>
+        let napisy = [
+    "Zaczął się Grudzień i chciałbym ci życzyć wszystkiego dobrego!",
+    "Jesteś najsłodszą osobą na świecie mój mały koteczku ❤️",
+    "Bardzo mocno cię kocham!",
+    "Uśmiechnij się bo masz najpiękniejszy uśmiech w całym wszechświecie!",
+    "Jesteś najważniejszą owocą w moim życiu",
+    "DOSTANIESZ MAŁY UPOMINEK!!!!",
+    "Oby każdy twój dzień był pełen radości i szczęścia!",
+    "Dzisiaj przesyłam bardzo dużo buziaków!",
+    "Kocham twoje usta!",
+    "Masz świetny gust do chłopaków! hehe",
+    "Jesteś najmądrzejszą dziewczyną na całym świecie!",
+    "Wysyłam ci najmocniejszego przytulaca na całym świecie!",
+    "Kocham cię całą najmocniej jak tylko potrafie",
+    "Życzę Ci miłego dnia i wieczoru!",
+    "Masaż?",
+    "Jesteś przepiękna!",
+    "Jesteś przesłodziutka",
+    "Przytulam cię i całuje",
+    "Dziś kolejny dzień uśmiechu",
+    "Niedługo święta i prezenty",
+    "Niedługo dostaniesz swój ukochany prezent!",
+    "Bardzo cie kocham!",
+    "Masz cudowny uśmiech misiaczku ",
+    "Wesołych Świąt! ❤️ Jesteś najwspaniajszą osobą na całym świecie i kocham cię całym moim sercem!"
+        ];
+
+        let jaka_data = 
+        [
+            "Dzień 1",
+            "Dzień 2",
+            "Dzień 3",
+            "Dzień 4",
+            "Dzień 5",
+            "Dzień 6",
+            "Dzień 7",
+            "Dzień 8",
+            "Dzień 9",
+            "Dzień 10",
+            "Dzień 11",
+            "Dzień 12",
+            "Dzień 13",
+            "Dzień 14",
+            "Dzień 15",
+            "Dzień 16",
+            "Dzień 17",
+            "Dzień 18",
+            "Dzień 19",
+            "Dzień 20",
+            "Dzień 21",
+            "Dzień 22",
+            "Dzień 23",
+            "Dzień 24"
+        ];
+
+        let zdjecia = [
+            "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExb2ZrbXF6bW14dGYycTBtbGltdnNzbGh0MTFwaDRwZXhnNXc1MDRrbSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/fCCy7Zjwtbm3XYfyxW/giphy.gif",
+            "https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExdXhtNzVpNzNsbWU3MjczdTlpYTAxdDhheDVyYWJ6cThsbTVwbmwzMyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/EwfsnXwoCSlpqvC2pG/giphy.gif",
+            "https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXR2aWdmeTFic2V0eXFkZDNreHlia29weHdtN2Y5YXAydnh4aDBxciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/UFXe6abxhjmcUYyafn/giphy.gif",
+            "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExMnpmeXplYTFoaXJpNW85cmc1dGRoc3FsaXg3Yjl5cHdyejhhdXV0aSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/aC8iEKbzwapdXQhH1J/giphy.gif",
+            "https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3aXRmY3gxYm94aGR6cDVha3V0enk0MnZkZmdqZmZrd3lhbW0wNTlvMyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/yXQJMFXnsPvvJ6waVk/giphy.gif"
+        ];
+
+        function pokazKalendarz()
+        {
+            document.getElementById("drugaglowna").style.display="inline-flex";
+            document.getElementById("drugaglowna").style.flexDirection="row";
+            document.getElementById("drugaglowna").style.flexWrap="wrap";
+            document.getElementById("drugaglowna").style.justifyContent="center";
+            document.getElementById("glowna").style.display="none";
+        }
+
+        function okienko(numerokna)
+        {
+            document.getElementById("drugaglowna").style.display="none";
+            let dzisiaj = new Date();
+            let dzien = dzisiaj.getDate();
+            let numerek = numerokna.slice(1);
+            if(numerek <= dzien)
+            {
+                // mozna otworzyc
+                let niespodzianka = document.getElementById("niespodzianka");
+                let tekst = document.getElementById("tekst");
+                let ktory = document.getElementById("jaki_dzien");
+                let zdjecie = document.getElementById("zdjecie");
+                zdjecie.src= zdjecia[Math.floor(Math.random() * zdjecia.length)];
+                niespodzianka.style.display="block";
+                ktory.innerHTML="<h2>"+jaka_data[numerek-1]+"</h2>";
+                tekst.innerHTML="<h2>"+napisy[numerek-1]+"</h2>";
+
+                // zmiana zdjecia w okienku
+                let drzwi = "drzwi"+numerek;
+                document.getElementById(drzwi).src="oknootwarte1.jpg";
+            }
+            else
+            {
+                document.getElementById("zawczesnie").style.display="block";
+                document.getElementById("glowna").style.display="none";
+            }
+        }
+
+        function zamknij(cozamyka)
+        {
+            document.getElementById(cozamyka).style.display="none";
+            document.getElementById("drugaglowna").style.display="inline-flex";
+            document.getElementById("drugaglowna").style.flexDirection="row";
+            document.getElementById("drugaglowna").style.flexWrap="wrap";
+            document.getElementById("drugaglowna").style.justifyContent="center";
+        }
+    </script>
+</body>
+</html>
